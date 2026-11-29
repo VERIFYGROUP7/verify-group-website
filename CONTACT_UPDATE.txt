@@ -1,7 +1,11 @@
-VERIFY GROUP — contact update
+VERIFY GROUP — contact page layout update
 
-Updated: clickable phone, email and Telegram contacts on all page footers; dedicated contact cards on contact.html; request form now asks for full name and one preferred contact method (phone, email or Telegram).
+The contact page now uses a compact, two-column layout inspired by the information hierarchy of Molfar's contact page:
+- Left: short introduction, clickable phone, email and Telegram contacts.
+- Right: compact request form.
+- Removed the oversized separate contact-card section and long preliminary-enquiry / passport-data warning copy.
+- Kept the existing form field names and Telegram function integration unchanged.
 
-IMPORTANT: The form field names `name` and `contact` were preserved so the existing Netlify Telegram function continues to work. No Telegram token or secret is included in this archive.
+No Telegram token or secret is included in this archive. Keep TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID only in Netlify environment variables.
 
-Deploy through the connected GitHub repository. Do not drag this ZIP directly into Netlify Drop.
+Deploy by committing the extracted site files to the connected GitHub repository's main branch. Keep the existing Netlify publish directory and functions directory settings unchanged.
