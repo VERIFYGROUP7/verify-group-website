@@ -1,0 +1,10 @@
+VERIFY GROUP — Telegram form integration
+
+The contact form sends a POST request to /.netlify/functions/telegram-notify.
+The function requires these Netlify environment variables (Functions scope):
+- TELEGRAM_BOT_TOKEN = the full token from @BotFather
+- TELEGRAM_CHAT_ID = the numeric destination chat ID
+
+After changing environment variables, trigger a new deploy so the function receives them.
+Never put the bot token in frontend HTML or share it in screenshots/messages.
+Test by submitting the live contact form after deployment. A success page is shown only after Telegram confirms delivery.
