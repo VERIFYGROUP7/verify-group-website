@@ -1,0 +1,7 @@
+VERIFY GROUP — contact update
+
+Updated: clickable phone, email and Telegram contacts on all page footers; dedicated contact cards on contact.html; request form now asks for full name and one preferred contact method (phone, email or Telegram).
+
+IMPORTANT: The form field names `name` and `contact` were preserved so the existing Netlify Telegram function continues to work. No Telegram token or secret is included in this archive.
+
+Deploy through the connected GitHub repository. Do not drag this ZIP directly into Netlify Drop.
