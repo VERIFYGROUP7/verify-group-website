@@ -1,0 +1,14 @@
+{
+  "name": "verify-group-website",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/.netlify/functions/telegram-notify"
+    ],
+    "html_handling": "auto-trailing-slash"
+  }
+}

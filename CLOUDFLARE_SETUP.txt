@@ -1,0 +1,1 @@
+Cloudflare Workers: upload all files to GitHub root, including .assetsignore. Keep existing Netlify files. Deploy command: npx wrangler deploy. In Settings > Variables and Secrets add TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID as secrets. Test contact form. SEO files still point to Netlify until cutover. Never commit tokens.
