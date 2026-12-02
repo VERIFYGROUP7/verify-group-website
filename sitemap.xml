@@ -1,33 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://verifygroup.netlify.app/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>1.0</priority>
+    <loc>https://verify-group-website.verifygroup.workers.dev/</loc>
   </url>
   <url>
-    <loc>https://verifygroup.netlify.app/services</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
+    <loc>https://verify-group-website.verifygroup.workers.dev/services</loc>
   </url>
   <url>
-    <loc>https://verifygroup.netlify.app/methodology</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
+    <loc>https://verify-group-website.verifygroup.workers.dev/methodology</loc>
   </url>
   <url>
-    <loc>https://verifygroup.netlify.app/about</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+    <loc>https://verify-group-website.verifygroup.workers.dev/about</loc>
   </url>
   <url>
-    <loc>https://verifygroup.netlify.app/faq</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+    <loc>https://verify-group-website.verifygroup.workers.dev/faq</loc>
   </url>
   <url>
-    <loc>https://verifygroup.netlify.app/contact</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.6</priority>
+    <loc>https://verify-group-website.verifygroup.workers.dev/contact</loc>
   </url>
 </urlset>
