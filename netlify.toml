@@ -1,0 +1,71 @@
+[[redirects]]
+  from = "/"
+  to = "https://verify-group-website.verifygroup.workers.dev/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index.html"
+  to = "https://verify-group-website.verifygroup.workers.dev/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services"
+  to = "https://verify-group-website.verifygroup.workers.dev/services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services.html"
+  to = "https://verify-group-website.verifygroup.workers.dev/services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/methodology"
+  to = "https://verify-group-website.verifygroup.workers.dev/methodology"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/methodology.html"
+  to = "https://verify-group-website.verifygroup.workers.dev/methodology"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about"
+  to = "https://verify-group-website.verifygroup.workers.dev/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about.html"
+  to = "https://verify-group-website.verifygroup.workers.dev/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq"
+  to = "https://verify-group-website.verifygroup.workers.dev/faq"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq.html"
+  to = "https://verify-group-website.verifygroup.workers.dev/faq"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact"
+  to = "https://verify-group-website.verifygroup.workers.dev/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact.html"
+  to = "https://verify-group-website.verifygroup.workers.dev/contact"
+  status = 301
+  force = true
