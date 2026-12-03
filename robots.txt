@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://verify-group-website.verifygroup.workers.dev/sitemap.xml
+Sitemap: https://verify-group-website.verifygroup.workers.dev/sitemap.txt
