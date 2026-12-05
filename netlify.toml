@@ -69,3 +69,15 @@
   to = "https://verify-group-website.verifygroup.workers.dev/contact"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/experience"
+  to = "https://verify-group-website.verifygroup.workers.dev/experience"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/experience.html"
+  to = "https://verify-group-website.verifygroup.workers.dev/experience"
+  status = 301
+  force = true
