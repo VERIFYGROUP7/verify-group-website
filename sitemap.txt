@@ -5,3 +5,9 @@ https://verify-group-website.verifygroup.workers.dev/about
 https://verify-group-website.verifygroup.workers.dev/faq
 https://verify-group-website.verifygroup.workers.dev/contact
 https://verify-group-website.verifygroup.workers.dev/experience
+https://verify-group-website.verifygroup.workers.dev/person-verification
+https://verify-group-website.verifygroup.workers.dev/company-verification
+https://verify-group-website.verifygroup.workers.dev/counterparty-verification
+https://verify-group-website.verifygroup.workers.dev/osint
+https://verify-group-website.verifygroup.workers.dev/reputation-analysis
+https://verify-group-website.verifygroup.workers.dev/due-diligence

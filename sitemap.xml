@@ -21,4 +21,22 @@
   <url>
     <loc>https://verify-group-website.verifygroup.workers.dev/experience</loc>
   </url>
+  <url>
+    <loc>https://verify-group-website.verifygroup.workers.dev/person-verification</loc>
+  </url>
+  <url>
+    <loc>https://verify-group-website.verifygroup.workers.dev/company-verification</loc>
+  </url>
+  <url>
+    <loc>https://verify-group-website.verifygroup.workers.dev/counterparty-verification</loc>
+  </url>
+  <url>
+    <loc>https://verify-group-website.verifygroup.workers.dev/osint</loc>
+  </url>
+  <url>
+    <loc>https://verify-group-website.verifygroup.workers.dev/reputation-analysis</loc>
+  </url>
+  <url>
+    <loc>https://verify-group-website.verifygroup.workers.dev/due-diligence</loc>
+  </url>
 </urlset>
