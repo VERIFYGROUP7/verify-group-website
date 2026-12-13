@@ -75,6 +75,40 @@
   html { scroll-behavior:auto!important }
 }
 @media print { .vg-await {opacity:1!important} }
+</style><style>.vg-invite[hidden]{display:none}
+.vg-invite{
+  position:fixed; z-index:80; right:18px; bottom:18px;
+  width:min(304px,calc(100vw - 32px)); max-height:calc(100dvh - 48px);
+  isolation:isolate; overflow-x:hidden;overflow-y:auto;padding:18px 17px 16px;border-radius:14px;
+  border:1px solid #90ddff55; color:white;
+  background:radial-gradient(circle at 92% -7%,transparent 0 46px,#bcf8ff52 47px, #ffffff08 48px 59px,#bcf8ff2b 60px, #ffffff05 61px 74px,#bcf8ff22 75px,transparent 76px),radial-gradient(ellipse at 104% 5%,#167fe6,transparent 63%),linear-gradient(132deg,#07274d,#074c9f);
+  box-shadow:0 15px 55px #02163255,0 3px 10px #0216321a;
+  animation:invite-in .42s cubic-bezier(.2,.74,.26,1) both;
+}
+.invite-close{position:absolute;top:1px;right:2px;background:transparent;color:#fff;border:0;cursor:pointer;display:grid;place-items:center;width:42px;height:42px;border-radius:50%}
+.invite-close:hover{background:#ffffff29}
+.invite-close svg{width:21px;height:21px}
+.invite-brand{font-size:10px;letter-spacing:.21em;font-weight:750;color:#9feaff;display:flex;align-items:center;gap:10px}
+.invite-brand::before{content:"";height:2px;width:24px;background:#62deff}
+.vg-invite h2{color:#fff;font-size:23px;letter-spacing:-.035em;line-height:1.08;max-width:285px;margin:12px 0 7px;text-wrap:balance}
+.vg-invite p{font-size:14px;line-height:1.4;color:#e5f4ff;margin:0 0 14px}
+.invite-links,.invite-links a{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.invite-links a{min-height:40px;gap:5px;font-size:13px;font-weight:650;text-decoration:none;justify-content:center}
+.invite-primary{background:white;color:#07346c;border-radius:8px;padding:0 10px}
+.invite-primary:hover{background:#cbf5ff}
+.invite-telegram{color:#fff}
+.invite-telegram:hover{text-decoration:underline}
+.vg-invite :focus-visible{outline:3px solid #8df3ff;outline-offset:3px}
+@keyframes invite-in{from{transform:translateY(18px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media(max-width:540px){
+  .vg-invite{right:12px;width:min(304px,calc(100vw - 24px));bottom:max(12px,env(safe-area-inset-bottom))}
+}
+@media(max-width:340px){
+  .vg-invite{padding-inline:13px}
+  .invite-links{gap:9px}
+}
+@media(prefers-reduced-motion:reduce){.vg-invite{animation:none}}
+@media print{.vg-invite{display:none}}
 </style></head><body><div class="topbar"><div class="wrap"><span data-i18n="top">Аналітичні дослідження та оцінка ризиків</span><span>UKRAINE · INTERNATIONAL OUTLOOK</span></div></div>
 <header class="nav"><div class="wrap navin"><a class="brand brand-logo" href="/" aria-label="SKN VERIFY GROUP home"><svg id="skn" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1295 300" width="100%" role="img" aria-label="SKN | VERIFY GROUP" style="display:block;overflow:hidden">
 <defs>
@@ -197,7 +231,7 @@
   update();
 })();
 </script>
-</a><nav class="links" id="navlinks"><a href="/" data-i18n="nav_home">Головна</a><a href="/services" data-i18n="nav_services" class="active">Послуги</a><a href="/about" data-i18n="nav_about">Про нас</a><a href="/experience" data-i18n="nav_experience">Досвід</a><a href="/methodology" data-i18n="nav_method">Методологія</a><a href="/faq" data-i18n="nav_faq">FAQ</a><a href="/contact" data-i18n="nav_contact">Контакти</a></nav><div class="navright"><button class="lang" id="langbtn" type="button">EN</button><button class="menu" id="menubtn" type="button" aria-label="Open menu">☰</button></div></div></header><main><section class="page-hero"><div class="wrap"><nav class="seo-crumb" aria-label="Breadcrumb"><a href="/" data-i18n="sv_home">Головна</a><span> / </span><a href="/services" data-i18n="sv_services">Послуги</a><span> / </span><span data-i18n="sv_title">Перевірка компаній</span></nav><div class="eyebrow">VERIFY GROUP / CORPORATE</div><h1 data-i18n="sv_title" >Перевірка компаній</h1><p data-i18n="sv_intro" >Коли ви розглядаєте інвестицію, великий договір або новий напрям співпраці, важливо розуміти, з якою юридичною особою маєте справу. Аналіз зосереджується на самій компанії та її публічній корпоративній історії.</p></div></section><section class="section soft"><div class="wrap seo-content"><div><div class="kicker">VERIFY GROUP / ANALYSIS</div><h2 data-i18n="sv_head" >Зрозуміти бізнес до ухвалення рішення</h2><h3 data-i18n="sv_review" >Що аналізуємо</h3><ul><li data-i18n="sv_item0" >Реєстраційний статус, реквізити та заявлені види діяльності.</li><li data-i18n="sv_item1" >Публічно доступні відомості про структуру власності та управління.</li><li data-i18n="sv_item2" >Доступні відомості про судові спори, санкції та інші ділові ризики, якщо це доречно.</li></ul><div class="statement"><h3 data-i18n="sv_result" >Що ви отримаєте</h3><p data-i18n="sv_result_text" >Структурований огляд компанії з посиланнями на джерела, датою перевірки та поясненням суттєвих сигналів ризику. Це аналітична підтримка, а не гарантія надійності бізнесу.</p></div><div class="seo-faq"><h3 data-i18n="sv_q" >Чим це відрізняється від перевірки контрагента?</h3><p data-i18n="sv_a" >Перевірка компанії описує сам бізнес. Перевірка контрагента оцінює доступні відомості у контексті конкретної майбутньої угоди.</p></div><p data-i18n="sv_note">Працюємо лише із законно доступною інформацією за належної правової підстави. Дослідження не гарантує виявлення всіх ризиків.</p><div class="seo-cta"><a href="/contact#request" class="btn" data-i18n="sv_cta">Обговорити запит</a><a href="/methodology" class="text-link" data-i18n="sv_method">Як ми працюємо →</a></div></div><aside class="seo-side"><h3 data-i18n="sv_other" >Інші послуги</h3><a data-i18n="sv_other0" href="/person-verification">Перевірка публічного профілю особи</a><a data-i18n="sv_other2" href="/counterparty-verification">Перевірка контрагентів</a><a data-i18n="sv_other3" href="/osint">OSINT-дослідження</a><a data-i18n="sv_other4" href="/reputation-analysis">Репутаційний аналіз</a><a data-i18n="sv_other5" href="/due-diligence">Комплексна поглиблена перевірка (Due Diligence)</a><a href="/services" data-i18n="sv_back">Усі послуги →</a></aside></div></section></main><footer class="footer"><div class="wrap footerin"><span class="footbrand">VERIFY GROUP</span><span>INSIGHT. SECURITY. TRUST.</span><div class="footercontacts"><a href="tel:+380759132263" aria-label="Call VERIFY GROUP">+380 75 913 22 63</a><a href="mailto:verifygroup7@gmail.com" aria-label="Email VERIFY GROUP">verifygroup7@gmail.com</a><a href="https://t.me/verifygroupp_bot" target="_blank" rel="noopener" aria-label="Telegram VERIFY GROUP">@verifygroupp_bot</a></div><span>© <span id="year"></span> VERIFY GROUP</span></div></footer><script>
+</a><nav class="links" id="navlinks"><a href="/" data-i18n="nav_home">Головна</a><a href="/services" data-i18n="nav_services" class="active">Послуги</a><a href="/about" data-i18n="nav_about">Про нас</a><a href="/experience" data-i18n="nav_experience">Досвід</a><a href="/methodology" data-i18n="nav_method">Методологія</a><a href="/faq" data-i18n="nav_faq">FAQ</a><a href="/contact" data-i18n="nav_contact">Контакти</a></nav><div class="navright"><button class="lang" id="langbtn" type="button">EN</button><button class="menu" id="menubtn" type="button" aria-label="Open menu">☰</button></div></div></header><main><section class="page-hero"><div class="wrap"><nav class="seo-crumb" aria-label="Breadcrumb"><a href="/" data-i18n="sv_home">Головна</a><span> / </span><a href="/services" data-i18n="sv_services">Послуги</a><span> / </span><span data-i18n="sv_title">Перевірка компаній</span></nav><div class="eyebrow">VERIFY GROUP / CORPORATE</div><h1 data-i18n="sv_title" >Перевірка компаній</h1><p data-i18n="sv_intro" >Коли ви розглядаєте інвестицію, великий договір або новий напрям співпраці, важливо розуміти, з якою юридичною особою маєте справу. Аналіз зосереджується на самій компанії та її публічній корпоративній історії.</p></div></section><section class="section soft"><div class="wrap seo-content"><div><div class="kicker">VERIFY GROUP / ANALYSIS</div><h2 data-i18n="sv_head" >Зрозуміти бізнес до ухвалення рішення</h2><h3 data-i18n="sv_review" >Що аналізуємо</h3><ul><li data-i18n="sv_item0" >Реєстраційний статус, реквізити та заявлені види діяльності.</li><li data-i18n="sv_item1" >Публічно доступні відомості про структуру власності та управління.</li><li data-i18n="sv_item2" >Доступні відомості про судові спори, санкції та інші ділові ризики, якщо це доречно.</li></ul><div class="statement"><h3 data-i18n="sv_result" >Що ви отримаєте</h3><p data-i18n="sv_result_text" >Структурований огляд компанії з посиланнями на джерела, датою перевірки та поясненням суттєвих сигналів ризику. Це аналітична підтримка, а не гарантія надійності бізнесу.</p></div><div class="seo-faq"><h3 data-i18n="sv_q" >Чим це відрізняється від перевірки контрагента?</h3><p data-i18n="sv_a" >Перевірка компанії описує сам бізнес. Перевірка контрагента оцінює доступні відомості у контексті конкретної майбутньої угоди.</p></div><p data-i18n="sv_note">Працюємо лише із законно доступною інформацією за належної правової підстави. Дослідження не гарантує виявлення всіх ризиків.</p><div class="seo-cta"><a href="/contact#request" class="btn" data-i18n="sv_cta">Обговорити запит</a><a href="/methodology" class="text-link" data-i18n="sv_method">Як ми працюємо →</a></div></div><aside class="seo-side"><h3 data-i18n="sv_other" >Інші послуги</h3><a data-i18n="sv_other0" href="/person-verification">Перевірка публічного профілю особи</a><a data-i18n="sv_other2" href="/counterparty-verification">Перевірка контрагентів</a><a data-i18n="sv_other3" href="/osint">OSINT-дослідження</a><a data-i18n="sv_other4" href="/reputation-analysis">Репутаційний аналіз</a><a data-i18n="sv_other5" href="/due-diligence">Комплексна поглиблена перевірка (Due Diligence)</a><a href="/services" data-i18n="sv_back">Усі послуги →</a></aside></div></section></main><footer class="footer"><div class="wrap footerin"><span class="footbrand">VERIFY GROUP</span><span>INSIGHT. SECURITY. TRUST.</span><div class="footercontacts"><a href="tel:+380759132263" aria-label="Call VERIFY GROUP">+380 75 913 22 63</a><a href="mailto:verifygroup7@gmail.com" aria-label="Email VERIFY GROUP">verifygroup7@gmail.com</a><a href="https://t.me/VERIFYGROUPP" target="_blank" rel="noopener" aria-label="Telegram VERIFY GROUP">@VERIFYGROUPP</a></div><span>© <span id="year"></span> VERIFY GROUP</span></div></footer><script>
 const dict={
 en:{
 "sv_home":"Home",
@@ -388,5 +422,100 @@ btn.addEventListener("click",()=>{if(lang==="uk"){setLang("en")}else{location.re
       if (block.open) motion(block.querySelector('p'),0,380,9);
     });
   });
+})();
+</script><aside class="vg-invite" id="vg-invite" aria-labelledby="invite-title" hidden>
+  <button type="button" class="invite-close" aria-label="Закрити"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button>
+  <div class="invite-brand">VERIFY GROUP</div>
+  <h2 id="invite-title">Що перевірити?</h2>
+  <p>Опишіть ситуацію. Підкажемо, з чого почати перевірку.</p>
+  <div class="invite-links">
+    <a href="/contact#request" class="invite-primary"><span>Залишити запит</span><svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><path d="M4 16L16 4M5 4H16V15"/></svg></a>
+    <a href="https://t.me/VERIFYGROUPP" target="_blank" rel="noopener" class="invite-telegram"><svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3.4 2.6 10.6c-1.4.6-1.4 1.4-.3 1.8l4.8 1.5 2 6c.3.7.6.8 1.1.3l2.7-2.7 5.2 3.9c.8.5 1.5.2 1.7-.9l3-15.7c.3-1.5-.5-1.9-1.8-1.4ZM9.6 17.6l-1.1-4L18.7 7c.4-.3.6 0 .3.3l-8.4 7.6-.4 3Z"/></svg>Telegram</a>
+  </div>
+</aside>
+<script>(() => {
+  const panel = document.querySelector('#vg-invite');
+  const cooldown = 60 * 60 * 1000;
+  const delay = 45000;
+  const lastKey = 'vg.invitation.last';
+  const timeKey = 'vg.invitation.visibleMs';
+  const closeButton = panel.querySelector('.invite-close');
+  function translate() {
+    const en = document.documentElement.lang === 'en';
+    panel.querySelector('h2').textContent = en ? 'What should we check?' : 'Що перевірити?';
+    panel.querySelector('p').textContent = en ? 'Tell us about your situation. We’ll suggest where to start.' : 'Опишіть ситуацію. Підкажемо, з чого почати перевірку.';
+    panel.querySelector('.invite-primary span').textContent = en ? 'Send an enquiry' : 'Залишити запит';
+    closeButton.setAttribute('aria-label', en ? 'Close' : 'Закрити');
+  }
+  let timer, since=null, elapsed=0, last=0, pending=false;
+  function remaining() {
+    for (const key of ['localStorage', 'sessionStorage']) {
+      try {
+        last=Math.max(last, Number(window[key].getItem(lastKey)) || 0);
+      } catch {}
+    }
+    return Math.max(0, last + cooldown - Date.now());
+  }
+  function plan() {
+    clearTimeout(timer);
+    if (document.hidden || since===null || !panel.hidden || pending) return;
+    const wait = Math.max(remaining(),delay-elapsed-(performance.now()-since),0);
+    timer=setTimeout(check,wait);
+  }
+  function saveTime() {
+    clearTimeout(timer);
+    if (since===null) return;
+    elapsed=Math.min(delay,elapsed+performance.now()-since);
+    since=null;
+    try { sessionStorage.setItem(timeKey,String(elapsed)); } catch {}
+  }
+  function resume() {
+    if (document.hidden) return saveTime();
+    if (since===null) {
+      try {elapsed=Number(sessionStorage.getItem(timeKey)) || elapsed;} catch {}
+      since=performance.now();
+    }
+    plan();
+  }
+  function dismiss() {
+    if (panel.hidden) return;
+    panel.hidden=true;
+    plan();
+  }
+  function eligible() {
+    if (document.hidden || since===null || !panel.hidden) return false;
+    const range=document.documentElement.scrollHeight-innerHeight;
+    return (range<=0 || scrollY>=range*.4) &&
+      !document.querySelector('.links.open,dialog[open],input:focus,textarea:focus,select:focus');
+  }
+  function show() {
+    if (!eligible() || remaining()>0 || elapsed+performance.now()-since<delay) return;
+    last=Date.now();
+    try {localStorage.setItem(lastKey,String(last));}
+    catch {try {sessionStorage.setItem(lastKey,String(last));} catch {}}
+    translate();
+    panel.hidden=false;
+  }
+  async function check() {
+    if (!eligible()) {
+      if (!document.hidden && since!==null && panel.hidden) timer=setTimeout(check,500);
+      return;
+    }
+    pending=true;
+    try {
+      if (navigator.locks) await navigator.locks.request(lastKey,show);
+      else show();
+    } catch {show();}
+    finally {pending=false;plan();}
+  }
+  closeButton.addEventListener('click',dismiss);
+  panel.querySelectorAll('a').forEach(a=>a.addEventListener('click',dismiss));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape') dismiss();});
+  new MutationObserver(translate).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  window.addEventListener('storage',e=>{if(e.key===lastKey) plan();});
+  window.addEventListener('pagehide',()=>{saveTime();dismiss();});
+  window.addEventListener('pageshow',resume);
+  document.addEventListener('visibilitychange',resume);
+  resume();
 })();
 </script></body></html>
