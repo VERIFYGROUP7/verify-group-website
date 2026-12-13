@@ -60,7 +60,7 @@
 
 /* V6 preview: balanced desktop navigation */
 @media(min-width:1100px){.nav .navin{width:min(1360px,calc(100% - 64px));gap:clamp(22px,2.1vw,34px)}.nav .brand-logo{width:clamp(215px,17vw,250px);flex:0 0 clamp(215px,17vw,250px)}.nav .links{flex:1 1 0;max-width:880px;min-width:0;justify-content:space-between;gap:clamp(17px,1.85vw,29px);font-size:clamp(16px,1.38vw,19px);font-weight:600;white-space:nowrap}.nav .links a{font-size:inherit;flex:0 0 auto}.nav .navright{flex:0 0 auto}}
-</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://verify-group-website.verifygroup.workers.dev/about#webpage", "url": "https://verify-group-website.verifygroup.workers.dev/about", "name": "Про VERIFY GROUP — аналітика та оцінка ризиків", "description": "Дізнайтеся про підхід VERIFY GROUP до аналітичних досліджень, корпоративної перевірки, OSINT та відповідальної роботи з інформацією.", "inLanguage": "uk", "isPartOf": {"@id": "https://verify-group-website.verifygroup.workers.dev/#website"}}]}</script><style>@media screen and (prefers-reduced-motion: no-preference) {
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://verify-group-website.verifygroup.workers.dev/about#webpage", "url": "https://verify-group-website.verifygroup.workers.dev/about", "name": "Про VERIFY GROUP — аналітика та оцінка ризиків", "description": "Дізнайтеся про підхід VERIFY GROUP до аналітичних досліджень, корпоративної перевірки, OSINT та відповідальної роботи з інформацією.", "inLanguage": "uk", "isPartOf": {"@id": "https://verify-group-website.verifygroup.workers.dev/#website"}}]}</script><style>@media screen {
   .vg-await { opacity:0; }
   .vg-await:focus-within { opacity:1; }
   .vg-line.eyebrow::before { transform-origin:left; animation:draw-line .72s cubic-bezier(.16,.7,.26,1) both; }
@@ -71,7 +71,6 @@
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior:auto!important }
-  .hero *, .sector-track {animation:none!important}
 }
 @media print { .vg-await {opacity:1!important} }
 </style></head><body><div class="topbar"><div class="wrap"><span data-i18n="top">Аналітичні дослідження та оцінка ризиків</span><span>UKRAINE · INTERNATIONAL OUTLOOK</span></div></div>
@@ -180,7 +179,6 @@
     }));
   }
   frame(0);
-  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
   let start=performance.now(),last=start,handle;
   function tick(now) {
     if (now-last>=31){
@@ -191,11 +189,9 @@
   }
   function update(){
     cancelAnimationFrame(handle);
-    if (reduce.matches) frame(0);
-    else if(!document.hidden) handle=requestAnimationFrame(tick);
+    if (!document.hidden) handle=requestAnimationFrame(tick);
   }
   document.addEventListener('visibilitychange',update);
-  reduce.addEventListener('change',update);
   update();
 })();
 </script>
@@ -221,7 +217,7 @@ function setLang(next){lang=next;document.documentElement.lang=lang;btn.textCont
 btn.addEventListener("click",()=>{if(lang==="uk"){setLang("en")}else{location.reload()}});document.getElementById("menubtn").addEventListener("click",()=>document.getElementById("navlinks").classList.toggle("open"));document.querySelectorAll("#navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open")));document.getElementById("year").textContent=new Date().getFullYear();
 </script><script>(() => {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  if (reduced.matches || !window.IntersectionObserver || !Element.prototype.animate) return;
+  if (!window.IntersectionObserver || !Element.prototype.animate) return;
   const targets = [
     '.hero .actions', '.page-hero .eyebrow', '.page-hero p', '.seo-crumb',
     'main h1:not(.hero h1)', 'main h2', 'main .kicker', 'main .lead',
@@ -233,6 +229,12 @@ btn.addEventListener("click",()=>{if(lang==="uk"){setLang("en")}else{location.re
   ];
   const rows = '.service,.stat,.step,.principle,.photo-case,details,.direct-contact,.seo-content li';
   const motion = (el,delay,duration,offset,mask=false) => {
+    if (reduced.matches) {
+      el.animate([{opacity:0},{opacity:1}], {
+        duration:450, delay, easing:'ease-out', fill:'backwards'
+      });
+      return;
+    }
     const from={opacity:0, translate:'0 '+offset+'px'};
     const to={opacity:1, translate:'0 0'};
     if(mask){
@@ -258,7 +260,7 @@ btn.addEventListener("click",()=>{if(lang==="uk"){setLang("en")}else{location.re
   }
   function show(el,delay) {
     el.classList.remove('vg-await');
-    if (reduced.matches || el.matches(':focus-within')) return;
+    if (el.matches(':focus-within')) return;
     if (el.matches('h1,h2')) return title(el,delay);
     if (el.matches('.service,.eyebrow')) el.classList.add('vg-line');
     const isCard=el.matches(rows);
@@ -293,13 +295,8 @@ btn.addEventListener("click",()=>{if(lang==="uk"){setLang("en")}else{location.re
   }
   document.querySelectorAll('.faq details').forEach(block=>{
     block.addEventListener('toggle',()=>{
-      if (block.open && !reduced.matches) motion(block.querySelector('p'),0,380,9);
+      if (block.open) motion(block.querySelector('p'),0,380,9);
     });
-  });
-  reduced.addEventListener('change',()=> {
-    if (!reduced.matches) return;
-    observer.disconnect();
-    document.querySelectorAll('.vg-await').forEach(el=>el.classList.remove('vg-await'));
   });
 })();
 </script></body></html>
